@@ -1,0 +1,6 @@
+1. to round the result to 2 decimal places -  Math.round(F * 100.0) / 100.0
+c=37.7777
+round(c*100)=3777
+3777/100=37.77
+
+2. When we are returning double, then we should just multiply or divide it with double only like 100.0

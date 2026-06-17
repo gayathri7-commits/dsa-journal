@@ -1,0 +1,12 @@
+class Solution {
+    public List<String> hourglassPattern(int n) {
+        ArrayList<String> list=new ArrayList<>();
+        for(int i=n;i>1;i--) {
+            list.add(" ".repeat(n-i)+"*".repeat(2*i-1));
+        }
+        for(int i=1;i<=n;i++) {
+            list.add(" ".repeat(n-i)+"*".repeat(2*i-1));
+        }
+        return list;
+    }
+}

@@ -1,0 +1,3 @@
+1. Sheet Link: https://docs.google.com/spreadsheets/d/1sMRtRLj0RbCVqByAdM9hytmYi3styRZAit_nB4CVStw/edit?usp=sharing
+2. AlgoMaster: https://algomaster.io/learn/dsa/course-roadmap
+3. Github: https://github.com/gayathri7-commits/dsa-journal
